@@ -1,0 +1,8 @@
+tech-blog
+Copyright 2026 fan56
+
+Except for the third-party material listed below, the content of this repository is licensed under the Apache 2.0-NC License (LicenseRef-Apache-2.0-NC).
+
+Third-party material (each retained under its own license; see the notices embedded in dsh-opentui-0.28.1-architecture/index.html):
+- Archify viewer — Apache License 2.0, Copyright (c) 2026 tt-a1i (Archify); Copyright (c) 2025 Cocoon AI
+- JetBrains Mono font — SIL Open Font License 1.1, Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)

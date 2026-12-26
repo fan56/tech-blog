@@ -20,3 +20,7 @@ pi/             Pi · 我的终端 AI 编排者(单文件展示页)
 
 GitHub Pages → Deploy from a branch → `main` / root。仓库根目录有 `.nojekyll`,跳过 Jekyll 构建,HTML 原样托管。
 线上地址: <https://fan56.github.io/tech-blog/>
+
+## 许可证
+
+本项目基于 [Apache 2.0-NC 许可证](./LICENSE) 发布（标识：LicenseRef-Apache-2.0-NC；NC 指 No Claude，不是 Non-Commercial）。该许可证为 source-available 许可，不是 OSI 认可的开源许可证。许可证文本取自 [try-works/apachenc](https://github.com/try-works/apachenc)，仅删去了其中可选的自动化代理提示段。Copyright 2026 fan56。
