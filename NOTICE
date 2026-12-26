@@ -1,8 +1,14 @@
 tech-blog
 Copyright 2026 fan56
 
-Except for the third-party material listed below, the content of this repository is licensed under the Apache 2.0-NC License (LicenseRef-Apache-2.0-NC).
+Except for the third-party material listed below, the content of this repository (articles, HTML, CSS, JavaScript and charts authored by fan56) is licensed under the Apache 2.0-NC License (LicenseRef-Apache-2.0-NC).
 
-Third-party material (each retained under its own license; see the notices embedded in dsh-opentui-0.28.1-architecture/index.html):
-- Archify viewer — Apache License 2.0, Copyright (c) 2026 tt-a1i (Archify); Copyright (c) 2025 Cocoon AI
-- JetBrains Mono font — SIL Open Font License 1.1, Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+Third-party material. Each item is retained under its own license and is not subject to the No Claude exclusion of the Apache 2.0-NC License. Full license texts are in THIRD_PARTY_LICENSES.txt and in the notices embedded in the pages.
+
+- Archify embedded runtime and templates — Apache License 2.0 (portions under MIT). Copyright (c) 2026 tt-a1i (Archify); Copyright (c) 2025 Cocoon AI. Embedded in dsh-opentui-0.28.1-architecture/index.html.
+- JetBrains Mono font — SIL Open Font License 1.1. Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono). Embedded in dsh-opentui-0.28.1-architecture/index.html.
+- Apache ECharts 5.6.0 — Apache License 2.0. The embedded script header reads "Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements." (no separate copyright line is present in the page). Embedded in npm-downloads-2026-10/index.html.
+- ZRender (bundled with ECharts) — BSD 3-Clause. Copyright (c) 2013, Baidu Inc. (as embedded in the page; the upstream LICENSE at tag 5.6.0 reads Copyright (c) 2017, Baidu Inc.). Embedded in npm-downloads-2026-10/index.html.
+- Microsoft TypeScript helper code (bundled with ECharts) — Copyright (c) Microsoft Corporation, under the permissive license notice embedded in that page.
+
+Some pages load fonts from Google Fonts at runtime; those font files are not distributed with this repository.
